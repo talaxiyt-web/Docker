@@ -8,7 +8,7 @@ class Handler(BaseHTTPRequestHandler):
             response = {"aplicacion": "DevOps Demo", "estado": "funcionando"}
             self.send_response(200)
         elif self.path == "/health":
-            response = {"status": "ok"}
+            response = {"status": "error"}
             self.send_response(200)
         else:
             response = {"error": "Recurso no encontrado"}
